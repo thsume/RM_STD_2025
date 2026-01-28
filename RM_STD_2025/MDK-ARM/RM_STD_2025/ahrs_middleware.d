@@ -1,0 +1,13 @@
+rm_std_2025\ahrs_middleware.o: ..\BMI088\algorithm\AHRS_middleware.c
+rm_std_2025\ahrs_middleware.o: ..\BMI088\algorithm\AHRS_MiddleWare.h
+rm_std_2025\ahrs_middleware.o: ..\BMI088\algorithm\AHRS.h
+rm_std_2025\ahrs_middleware.o: ..\BMI088\algorithm\AHRS_MiddleWare.h
+rm_std_2025\ahrs_middleware.o: ..\BMI088\algorithm\AHRS.h
+rm_std_2025\ahrs_middleware.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
+rm_std_2025\ahrs_middleware.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+rm_std_2025\ahrs_middleware.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+rm_std_2025\ahrs_middleware.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+rm_std_2025\ahrs_middleware.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+rm_std_2025\ahrs_middleware.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+rm_std_2025\ahrs_middleware.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+rm_std_2025\ahrs_middleware.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h

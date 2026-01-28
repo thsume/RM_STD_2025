@@ -1,0 +1,17 @@
+rm_std_2025\supportfunctions.o: C:/Users/thsume/AppData/Local/Arm/Packs/ARM/CMSIS-DSP/1.16.2/Source/SupportFunctions/SupportFunctions.c
+rm_std_2025\supportfunctions.o: C:/Users/thsume/AppData/Local/Arm/Packs/ARM/CMSIS-DSP/1.16.2/Source/SupportFunctions/arm_barycenter_f32.c
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\Include\dsp/support_functions.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\Include\arm_math_types.h
+rm_std_2025\supportfunctions.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+rm_std_2025\supportfunctions.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\Include\arm_math_memory.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\Include\dsp/none.h
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\Include\dsp/utils.h
+rm_std_2025\supportfunctions.o: C:/Users/thsume/AppData/Local/Arm/Packs/ARM/CMSIS-DSP/1.16.2/Source/SupportFunctions/arm_bitonic_sort_f32.c
+rm_std_2025\supportfunctions.o: C:\Users\thsume\AppData\Local\Arm\Packs\ARM\CMSIS-DSP\1.16.2\PrivateInclude\arm_sorting.h
+rm_std_2025\supportfunctions.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
